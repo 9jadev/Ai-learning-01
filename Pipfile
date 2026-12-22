@@ -1,0 +1,27 @@
+[[source]]
+url = "https://pypi.org/simple"
+verify_ssl = true
+name = "pypi"
+
+[packages]
+dotenv = "*"
+openai = "*"
+tiktoken = "*"
+transformers = "*"
+torch = "*"
+sentence-transformers = "*"
+langchain = "*"
+langchain-text-splitters = "*"
+langchain-huggingface = "*"
+langchain-chroma = "*"
+pypdf = "*"
+langchain-groq = "*"
+langchain-tavily = "*"
+pydantic = "*"
+psycopg = {extras = ["binary"], version = "*"}
+langgraph-checkpoint-postgres = "*"
+
+[dev-packages]
+
+[requires]
+python_version = "3.14"

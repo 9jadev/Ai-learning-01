@@ -1,0 +1,14 @@
+# Secrets: never commit real API keys
+.env
+
+# Python
+__pycache__/
+*.pyc
+
+# Local Chroma vector database (rebuilt by rag.py on each run)
+chroma/
+
+# Local backups and editor settings
+*.bak
+.vscode/
+.DS_Store
